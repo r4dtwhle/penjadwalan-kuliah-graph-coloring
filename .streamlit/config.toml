@@ -1,0 +1,24 @@
+# Tema "Wayfind": nilai hex = token di dashboard/static/tokens.css (oklch -> hex).
+[theme]
+base = "light"
+primaryColor = "#2055e1"
+backgroundColor = "#edf0f4"
+secondaryBackgroundColor = "#dde2e7"
+textColor = "#0a0d13"
+linkColor = "#0a0d13"
+borderColor = "#b9bec5"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "none"
+buttonRadius = "none"
+font = "Chivo Mono:https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap, monospace"
+codeFont = "Chivo Mono, monospace"
+baseFontSize = 15
+headingFontWeights = [800, 800, 800, 800, 800, 800]
+headingFontSizes = ["1.728rem", "1.2rem", "1rem", "1rem", "1rem", "1rem"]
+dataframeHeaderBackgroundColor = "#dde2e7"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#dde2e7"
+secondaryBackgroundColor = "#edf0f4"

@@ -1,0 +1,23 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "wayfind",
+  "axes": "light/mono/cool",
+  "nav": "kept",
+  "signature": "step board plate beside the conflict graph",
+  "sections": [
+   "beranda",
+   "data",
+   "graf",
+   "simulasi",
+   "hasil",
+   "perbandingan"
+  ],
+  "waived": [],
+  "prompt": "lecture timetabling dashboard",
+  "date": "2026-12-14"
+ }
+]

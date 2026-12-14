@@ -1,0 +1,807 @@
+{
+  "name": "acak-besar-80mk",
+  "days": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis",
+    "Jumat"
+  ],
+  "periods": [
+    "07:00-09:30",
+    "09:40-12:10",
+    "13:00-15:30",
+    "15:40-18:10"
+  ],
+  "max_per_day_per_group": 2,
+  "late_periods": 1,
+  "courses": [
+    {
+      "code": "MK001",
+      "name": "Algoritma",
+      "lecturer": "Dr. Fitri",
+      "groups": [
+        "IF-3A",
+        "IF-7D"
+      ],
+      "students": 63
+    },
+    {
+      "code": "MK002",
+      "name": "Basis Data",
+      "lecturer": "Dr. Budi 2",
+      "groups": [
+        "IF-3C",
+        "IF-1B"
+      ],
+      "students": 75
+    },
+    {
+      "code": "MK003",
+      "name": "Jaringan",
+      "lecturer": "Dr. Citra 2",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 38
+    },
+    {
+      "code": "MK004",
+      "name": "Kecerdasan Buatan",
+      "lecturer": "Dr. Oki",
+      "groups": [
+        "IF-7C"
+      ],
+      "students": 42
+    },
+    {
+      "code": "MK005",
+      "name": "Statistika",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 25
+    },
+    {
+      "code": "MK006",
+      "name": "Kalkulus",
+      "lecturer": "Dr. Nanda",
+      "groups": [
+        "IF-5C"
+      ],
+      "students": 37
+    },
+    {
+      "code": "MK007",
+      "name": "Pemrograman Web",
+      "lecturer": "Dr. Hana",
+      "groups": [
+        "IF-3B",
+        "IF-1C"
+      ],
+      "students": 62
+    },
+    {
+      "code": "MK008",
+      "name": "Sistem Operasi",
+      "lecturer": "Dr. Eko",
+      "groups": [
+        "IF-5C"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK009",
+      "name": "Grafika",
+      "lecturer": "Dr. Dewi 2",
+      "groups": [
+        "IF-7C"
+      ],
+      "students": 41
+    },
+    {
+      "code": "MK010",
+      "name": "Etika Profesi",
+      "lecturer": "Dr. Fitri 2",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 38
+    },
+    {
+      "code": "MK011",
+      "name": "Struktur Data",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7C"
+      ],
+      "students": 43
+    },
+    {
+      "code": "MK012",
+      "name": "Matematika Diskrit",
+      "lecturer": "Dr. Gilang 2",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK013",
+      "name": "Rekayasa Perangkat Lunak",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 45
+    },
+    {
+      "code": "MK014",
+      "name": "Keamanan Siber",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-1C"
+      ],
+      "students": 40
+    },
+    {
+      "code": "MK015",
+      "name": "Data Mining",
+      "lecturer": "Dr. Oki",
+      "groups": [
+        "IF-7C"
+      ],
+      "students": 39
+    },
+    {
+      "code": "MK016",
+      "name": "Interaksi Manusia Komputer",
+      "lecturer": "Dr. Dewi 2",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 40
+    },
+    {
+      "code": "MK017",
+      "name": "Mobile Programming",
+      "lecturer": "Dr. Budi 2",
+      "groups": [
+        "IF-5C"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK018",
+      "name": "Cloud Computing",
+      "lecturer": "Dr. Joko",
+      "groups": [
+        "IF-7D"
+      ],
+      "students": 34
+    },
+    {
+      "code": "MK019",
+      "name": "Pembelajaran Mesin",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-3D",
+        "IF-1B"
+      ],
+      "students": 71
+    },
+    {
+      "code": "MK020",
+      "name": "Arsitektur Komputer",
+      "lecturer": "Dr. Fitri 2",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 35
+    },
+    {
+      "code": "MK021",
+      "name": "Algoritma 2",
+      "lecturer": "Dr. Budi",
+      "groups": [
+        "IF-5B"
+      ],
+      "students": 28
+    },
+    {
+      "code": "MK022",
+      "name": "Basis Data 2",
+      "lecturer": "Dr. Andi 2",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 33
+    },
+    {
+      "code": "MK023",
+      "name": "Jaringan 2",
+      "lecturer": "Dr. Eko",
+      "groups": [
+        "IF-7A"
+      ],
+      "students": 41
+    },
+    {
+      "code": "MK024",
+      "name": "Kecerdasan Buatan 2",
+      "lecturer": "Dr. Nanda",
+      "groups": [
+        "IF-7B",
+        "IF-3D"
+      ],
+      "students": 57
+    },
+    {
+      "code": "MK025",
+      "name": "Statistika 2",
+      "lecturer": "Dr. Fitri",
+      "groups": [
+        "IF-3A",
+        "IF-1A"
+      ],
+      "students": 72
+    },
+    {
+      "code": "MK026",
+      "name": "Kalkulus 2",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-1A"
+      ],
+      "students": 27
+    },
+    {
+      "code": "MK027",
+      "name": "Pemrograman Web 2",
+      "lecturer": "Dr. Irfan",
+      "groups": [
+        "IF-1A",
+        "IF-7D"
+      ],
+      "students": 61
+    },
+    {
+      "code": "MK028",
+      "name": "Sistem Operasi 2",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK029",
+      "name": "Grafika 2",
+      "lecturer": "Dr. Budi",
+      "groups": [
+        "IF-1D"
+      ],
+      "students": 43
+    },
+    {
+      "code": "MK030",
+      "name": "Etika Profesi 2",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7B",
+        "IF-5A"
+      ],
+      "students": 51
+    },
+    {
+      "code": "MK031",
+      "name": "Struktur Data 2",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-7A",
+        "IF-1B"
+      ],
+      "students": 75
+    },
+    {
+      "code": "MK032",
+      "name": "Matematika Diskrit 2",
+      "lecturer": "Dr. Gilang 2",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 33
+    },
+    {
+      "code": "MK033",
+      "name": "Rekayasa Perangkat Lunak 2",
+      "lecturer": "Dr. Hana",
+      "groups": [
+        "IF-1B"
+      ],
+      "students": 40
+    },
+    {
+      "code": "MK034",
+      "name": "Keamanan Siber 2",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-5C"
+      ],
+      "students": 28
+    },
+    {
+      "code": "MK035",
+      "name": "Data Mining 2",
+      "lecturer": "Dr. Andi 2",
+      "groups": [
+        "IF-1B"
+      ],
+      "students": 41
+    },
+    {
+      "code": "MK036",
+      "name": "Interaksi Manusia Komputer 2",
+      "lecturer": "Dr. Kartika",
+      "groups": [
+        "IF-7D",
+        "IF-1C"
+      ],
+      "students": 64
+    },
+    {
+      "code": "MK037",
+      "name": "Mobile Programming 2",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-3D"
+      ],
+      "students": 45
+    },
+    {
+      "code": "MK038",
+      "name": "Cloud Computing 2",
+      "lecturer": "Dr. Irfan",
+      "groups": [
+        "IF-1B"
+      ],
+      "students": 26
+    },
+    {
+      "code": "MK039",
+      "name": "Pembelajaran Mesin 2",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK040",
+      "name": "Arsitektur Komputer 2",
+      "lecturer": "Dr. Eko 2",
+      "groups": [
+        "IF-7B"
+      ],
+      "students": 41
+    },
+    {
+      "code": "MK041",
+      "name": "Algoritma 3",
+      "lecturer": "Dr. Irfan",
+      "groups": [
+        "IF-7B",
+        "IF-7A"
+      ],
+      "students": 66
+    },
+    {
+      "code": "MK042",
+      "name": "Basis Data 3",
+      "lecturer": "Dr. Budi 2",
+      "groups": [
+        "IF-7B"
+      ],
+      "students": 44
+    },
+    {
+      "code": "MK043",
+      "name": "Jaringan 3",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-1C",
+        "IF-5C"
+      ],
+      "students": 71
+    },
+    {
+      "code": "MK044",
+      "name": "Kecerdasan Buatan 3",
+      "lecturer": "Dr. Fitri",
+      "groups": [
+        "IF-1B",
+        "IF-1A"
+      ],
+      "students": 75
+    },
+    {
+      "code": "MK045",
+      "name": "Statistika 3",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 32
+    },
+    {
+      "code": "MK046",
+      "name": "Kalkulus 3",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 32
+    },
+    {
+      "code": "MK047",
+      "name": "Pemrograman Web 3",
+      "lecturer": "Dr. Joko",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 39
+    },
+    {
+      "code": "MK048",
+      "name": "Sistem Operasi 3",
+      "lecturer": "Dr. Dewi 2",
+      "groups": [
+        "IF-1D"
+      ],
+      "students": 31
+    },
+    {
+      "code": "MK049",
+      "name": "Grafika 3",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-5B",
+        "IF-7C"
+      ],
+      "students": 76
+    },
+    {
+      "code": "MK050",
+      "name": "Etika Profesi 3",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 38
+    },
+    {
+      "code": "MK051",
+      "name": "Struktur Data 3",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7A"
+      ],
+      "students": 40
+    },
+    {
+      "code": "MK052",
+      "name": "Matematika Diskrit 3",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7A"
+      ],
+      "students": 44
+    },
+    {
+      "code": "MK053",
+      "name": "Rekayasa Perangkat Lunak 3",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-7C"
+      ],
+      "students": 34
+    },
+    {
+      "code": "MK054",
+      "name": "Keamanan Siber 3",
+      "lecturer": "Dr. Gilang",
+      "groups": [
+        "IF-3D",
+        "IF-3A"
+      ],
+      "students": 62
+    },
+    {
+      "code": "MK055",
+      "name": "Data Mining 3",
+      "lecturer": "Dr. Nanda",
+      "groups": [
+        "IF-1A",
+        "IF-1D"
+      ],
+      "students": 65
+    },
+    {
+      "code": "MK056",
+      "name": "Interaksi Manusia Komputer 3",
+      "lecturer": "Dr. Andi 2",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 31
+    },
+    {
+      "code": "MK057",
+      "name": "Mobile Programming 3",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-1A"
+      ],
+      "students": 34
+    },
+    {
+      "code": "MK058",
+      "name": "Cloud Computing 3",
+      "lecturer": "Dr. Gilang 2",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 32
+    },
+    {
+      "code": "MK059",
+      "name": "Pembelajaran Mesin 3",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7A"
+      ],
+      "students": 43
+    },
+    {
+      "code": "MK060",
+      "name": "Arsitektur Komputer 3",
+      "lecturer": "Dr. Gilang 2",
+      "groups": [
+        "IF-5D"
+      ],
+      "students": 29
+    },
+    {
+      "code": "MK061",
+      "name": "Algoritma 4",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-7A"
+      ],
+      "students": 33
+    },
+    {
+      "code": "MK062",
+      "name": "Basis Data 4",
+      "lecturer": "Dr. Maya",
+      "groups": [
+        "IF-5C"
+      ],
+      "students": 45
+    },
+    {
+      "code": "MK063",
+      "name": "Jaringan 4",
+      "lecturer": "Dr. Gilang 2",
+      "groups": [
+        "IF-7A",
+        "IF-1A"
+      ],
+      "students": 84
+    },
+    {
+      "code": "MK064",
+      "name": "Kecerdasan Buatan 4",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7D"
+      ],
+      "students": 34
+    },
+    {
+      "code": "MK065",
+      "name": "Statistika 4",
+      "lecturer": "Dr. Putri",
+      "groups": [
+        "IF-1B",
+        "IF-1D"
+      ],
+      "students": 69
+    },
+    {
+      "code": "MK066",
+      "name": "Kalkulus 4",
+      "lecturer": "Dr. Putri",
+      "groups": [
+        "IF-7D"
+      ],
+      "students": 38
+    },
+    {
+      "code": "MK067",
+      "name": "Pemrograman Web 4",
+      "lecturer": "Dr. Putri",
+      "groups": [
+        "IF-3C",
+        "IF-5B"
+      ],
+      "students": 62
+    },
+    {
+      "code": "MK068",
+      "name": "Sistem Operasi 4",
+      "lecturer": "Dr. Andi 2",
+      "groups": [
+        "IF-3D"
+      ],
+      "students": 27
+    },
+    {
+      "code": "MK069",
+      "name": "Grafika 4",
+      "lecturer": "Dr. Sari",
+      "groups": [
+        "IF-7A",
+        "IF-3A"
+      ],
+      "students": 66
+    },
+    {
+      "code": "MK070",
+      "name": "Etika Profesi 4",
+      "lecturer": "Dr. Citra",
+      "groups": [
+        "IF-3D"
+      ],
+      "students": 27
+    },
+    {
+      "code": "MK071",
+      "name": "Struktur Data 4",
+      "lecturer": "Dr. Hana",
+      "groups": [
+        "IF-3A",
+        "IF-5A"
+      ],
+      "students": 71
+    },
+    {
+      "code": "MK072",
+      "name": "Matematika Diskrit 4",
+      "lecturer": "Dr. Joko",
+      "groups": [
+        "IF-5C",
+        "IF-7B"
+      ],
+      "students": 71
+    },
+    {
+      "code": "MK073",
+      "name": "Rekayasa Perangkat Lunak 4",
+      "lecturer": "Dr. Kartika",
+      "groups": [
+        "IF-3D"
+      ],
+      "students": 28
+    },
+    {
+      "code": "MK074",
+      "name": "Keamanan Siber 4",
+      "lecturer": "Dr. Fitri",
+      "groups": [
+        "IF-1C"
+      ],
+      "students": 30
+    },
+    {
+      "code": "MK075",
+      "name": "Data Mining 4",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-7B"
+      ],
+      "students": 37
+    },
+    {
+      "code": "MK076",
+      "name": "Interaksi Manusia Komputer 4",
+      "lecturer": "Dr. Budi 2",
+      "groups": [
+        "IF-1B",
+        "IF-7B"
+      ],
+      "students": 64
+    },
+    {
+      "code": "MK077",
+      "name": "Mobile Programming 4",
+      "lecturer": "Dr. Rizal",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 37
+    },
+    {
+      "code": "MK078",
+      "name": "Cloud Computing 4",
+      "lecturer": "Dr. Irfan",
+      "groups": [
+        "IF-1C"
+      ],
+      "students": 37
+    },
+    {
+      "code": "MK079",
+      "name": "Pembelajaran Mesin 4",
+      "lecturer": "Dr. Lukman",
+      "groups": [
+        "IF-3D",
+        "IF-7C"
+      ],
+      "students": 85
+    },
+    {
+      "code": "MK080",
+      "name": "Arsitektur Komputer 4",
+      "lecturer": "Dr. Sari",
+      "groups": [
+        "IF-5C",
+        "IF-7C"
+      ],
+      "students": 59
+    }
+  ],
+  "rooms": [
+    {
+      "name": "R101",
+      "capacity": 40
+    },
+    {
+      "name": "R102",
+      "capacity": 50
+    },
+    {
+      "name": "R103",
+      "capacity": 60
+    },
+    {
+      "name": "R104",
+      "capacity": 100
+    },
+    {
+      "name": "R105",
+      "capacity": 50
+    },
+    {
+      "name": "R106",
+      "capacity": 80
+    },
+    {
+      "name": "R107",
+      "capacity": 120
+    },
+    {
+      "name": "R108",
+      "capacity": 80
+    },
+    {
+      "name": "R109",
+      "capacity": 120
+    },
+    {
+      "name": "R110",
+      "capacity": 40
+    }
+  ]
+}

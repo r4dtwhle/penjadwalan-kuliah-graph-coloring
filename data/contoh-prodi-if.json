@@ -1,0 +1,180 @@
+{
+  "name": "contoh-prodi-if",
+  "days": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis",
+    "Jumat"
+  ],
+  "periods": [
+    "07:30-10:00",
+    "10:15-12:45",
+    "13:30-16:00"
+  ],
+  "max_per_day_per_group": 2,
+  "late_periods": 1,
+  "courses": [
+    {
+      "code": "IF101",
+      "name": "Algoritma & Pemrograman",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-1A"
+      ],
+      "students": 40
+    },
+    {
+      "code": "IF102",
+      "name": "Matematika Diskrit",
+      "lecturer": "Dr. Budi",
+      "groups": [
+        "IF-1A",
+        "IF-1B"
+      ],
+      "students": 75
+    },
+    {
+      "code": "IF103",
+      "name": "Pengantar TI",
+      "lecturer": "Dr. Citra",
+      "groups": [
+        "IF-1B"
+      ],
+      "students": 38
+    },
+    {
+      "code": "IF104",
+      "name": "Algoritma & Pemrograman",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-1B"
+      ],
+      "students": 38
+    },
+    {
+      "code": "IF105",
+      "name": "Kalkulus",
+      "lecturer": "Dr. Budi",
+      "groups": [
+        "IF-1A"
+      ],
+      "students": 40
+    },
+    {
+      "code": "IF201",
+      "name": "Struktur Data",
+      "lecturer": "Dr. Andi",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 35
+    },
+    {
+      "code": "IF202",
+      "name": "Basis Data",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-3A",
+        "IF-3B"
+      ],
+      "students": 70
+    },
+    {
+      "code": "IF203",
+      "name": "Statistika",
+      "lecturer": "Dr. Budi",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 36
+    },
+    {
+      "code": "IF204",
+      "name": "Sistem Operasi",
+      "lecturer": "Dr. Eko",
+      "groups": [
+        "IF-3A"
+      ],
+      "students": 35
+    },
+    {
+      "code": "IF205",
+      "name": "Pemrograman Web",
+      "lecturer": "Dr. Citra",
+      "groups": [
+        "IF-3B"
+      ],
+      "students": 36
+    },
+    {
+      "code": "IF301",
+      "name": "Kecerdasan Buatan",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 42
+    },
+    {
+      "code": "IF302",
+      "name": "Jaringan Komputer",
+      "lecturer": "Dr. Eko",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 42
+    },
+    {
+      "code": "IF303",
+      "name": "Rekayasa Perangkat Lunak",
+      "lecturer": "Dr. Citra",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 42
+    },
+    {
+      "code": "IF304",
+      "name": "Data Mining",
+      "lecturer": "Dr. Dewi",
+      "groups": [
+        "IF-5A"
+      ],
+      "students": 42
+    },
+    {
+      "code": "IF305",
+      "name": "Keamanan Siber",
+      "lecturer": "Dr. Eko",
+      "groups": [
+        "IF-3B",
+        "IF-5A"
+      ],
+      "students": 78
+    },
+    {
+      "code": "IF106",
+      "name": "Pengantar TI",
+      "lecturer": "Dr. Citra",
+      "groups": [
+        "IF-1A"
+      ],
+      "students": 40
+    }
+  ],
+  "rooms": [
+    {
+      "name": "R101",
+      "capacity": 40
+    },
+    {
+      "name": "R102",
+      "capacity": 45
+    },
+    {
+      "name": "Aula",
+      "capacity": 90
+    }
+  ]
+}
