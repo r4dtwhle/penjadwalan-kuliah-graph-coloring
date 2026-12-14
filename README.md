@@ -4,6 +4,27 @@ Mata kuliah = **simpul**, bentrok (dosen sama / kelas sama) = **sisi**, slot wak
 Jadwal dibuat dengan algoritma pewarnaan graf greedy, lalu ruang dibagikan secara greedy *best-fit*,
 dan seluruh proses bisa diputar ulang langkah demi langkah di dashboard Streamlit.
 
+![Simulasi: graf konflik yang sedang diwarnai dan papan langkah](docs/screenshots/simulasi.png)
+
+<details>
+<summary>Screenshot halaman lain</summary>
+
+**Beranda**
+![Beranda](docs/screenshots/beranda.png)
+
+**Graf konflik**
+![Graf konflik](docs/screenshots/graf-konflik.png)
+
+**Hasil jadwal**
+![Hasil jadwal](docs/screenshots/hasil-jadwal.png)
+
+**Perbandingan algoritma**
+![Perbandingan algoritma](docs/screenshots/perbandingan.png)
+
+</details>
+
+Screenshot diambil dari dataset `contoh-prodi-if` (16 MK, 3 ruang, 15 slot).
+
 ## Menjalankan
 
 ```powershell
@@ -32,6 +53,7 @@ dashboard/
   static/      tokens.css (warna, font, jarak), base.css, app.css (gaya dashboard)
 .streamlit/    config.toml (tema Streamlit, nilainya sama dengan tokens.css)
 data/          dataset bawaan (JSON)
+docs/          screenshots/ untuk README
 tests/         pytest
 ```
 

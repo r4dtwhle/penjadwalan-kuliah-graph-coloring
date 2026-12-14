@@ -27,13 +27,23 @@ pg = st.navigation({
     ],
 })
 
-with st.sidebar:
-    if "dataset" in st.session_state:
-        ds = state.dataset()
-        st.markdown(f"**{ds.name}**")
-        st.html(viz.facts([("Mata kuliah", len(ds.courses)), ("Ruang", len(ds.rooms)),
-                           ("Slot waktu", len(ds.timeslots))]))
-        if state.results():
-            st.html(viz.facts([("Hasil tersimpan", len(state.results()))]))
+summary = st.sidebar.empty()
 
-pg.run()
+
+def draw_summary() -> None:
+    """Diisi sesudah halaman jalan, supaya dataset & jumlah hasil yang baru diubah halaman ikut tampil."""
+    if "dataset" not in st.session_state:
+        return
+    ds = state.dataset()
+    rows = [("Mata kuliah", len(ds.courses)), ("Ruang", len(ds.rooms)), ("Slot waktu", len(ds.timeslots))]
+    if state.results():
+        rows.append(("Hasil tersimpan", len(state.results())))
+    with summary.container():
+        st.markdown(f"**{ds.name}**")
+        st.html(viz.facts(rows))
+
+
+try:
+    pg.run()
+finally:  # juga saat halaman memanggil st.stop()
+    draw_summary()

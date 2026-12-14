@@ -1,3 +1,6 @@
+[client]
+toolbarMode = "minimal"
+
 # Tema "Wayfind": nilai hex = token di dashboard/static/tokens.css (oklch -> hex).
 [theme]
 base = "light"
